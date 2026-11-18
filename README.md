@@ -5,7 +5,15 @@
 
 📌 **扫码获取接口：**
 
-![tyy图片](https://tvboxysc.oss-cn-shanghai.aliyuncs.com/tyy.jpg)
+![影视仓接口地址](https://tvboxysc.oss-cn-shanghai.aliyuncs.com/xgg.jpg)
+
+
+|资源线路|接口地址|
+| ---- | ---- |
+|资源线路|https://tv.seekvpn.online|
+|高速4K接口地址|https://api.tvbox.xin|
+|高速APP线路|https://dash.tvdog.top|
+|饭太硬|https://fty.tvdog.top|
 
 
 通过微信小程序【软件小哥哥】获取接口地址，确保你使用的是**最新、可用、稳定的 TVBox 接口配置**。
