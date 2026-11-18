@@ -5,7 +5,8 @@
 
 📌 **扫码获取接口：**
 
-![扫码获取接口]([https://tvboxysc.oss-cn-shanghai.aliyuncs.com/tyy.jpg](https://tvboxysc.oss-cn-shanghai.aliyuncs.com/tyy.jpg))
+![tyy图片](https://tvboxysc.oss-cn-shanghai.aliyuncs.com/tyy.jpg)
+
 
 通过微信小程序【软件小哥哥】获取接口地址，确保你使用的是**最新、可用、稳定的 TVBox 接口配置**。
 
