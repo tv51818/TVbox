@@ -2,23 +2,12 @@
 
 欢迎访问 影视仓 TVBOX 接口项目！本项目专注于分享和更新稳定可用的 **影视仓直播接口**、**影视仓配置接口**、**TVBox直播源地址**，适用于各种电视盒子、安卓电视和 TVBox 电视版 App 用户。
 
-
-📌 **扫码获取接口：**
-
-![影视仓接口地址](https://tvboxysc.oss-cn-shanghai.aliyuncs.com/xgg.jpg)
-
-
 |资源线路|接口地址|
 | ---- | ---- |
 |资源线路|https://tv.seekvpn.online|
 |高速4K接口地址|https://api.tvbox.xin|
 |高速APP线路|https://dash.tvdog.top|
 |饭太硬|https://fty.tvdog.top|
-
-
-通过微信小程序【软件小哥哥】获取接口地址，确保你使用的是**最新、可用、稳定的 TVBox 接口配置**。
-
-**影视仓接口管理系统** https://api.starlink.fan
 
 **内含600条接口，电视TV软件下载**
 ---
